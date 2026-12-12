@@ -1,11 +1,13 @@
 {%- comment -%}
   Renders a star rating. Pass either `product` (reads Shopify's standard
-  reviews metafields, filled by Judge.me) or `rating` + `count` directly.
+  reviews metafields, filled by Judge.me) or `rating` + `count` directly. On a product page `product` is global,
+  so it is only used when no rating is passed (otherwise each single review
+  showed the product average).
 {%- endcomment -%}
 {%- liquid
   assign r = rating
   assign c = count
-  if product != blank
+  if product != blank and rating == blank
     assign r = product.metafields.reviews.rating.value.rating
     assign c = product.metafields.reviews.rating_count.value
   endif

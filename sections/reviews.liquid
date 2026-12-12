@@ -75,7 +75,7 @@
                 <img class="quote__img" src="{{ rv.pictures_urls.first.huge | replace: 'width=1024', 'width=640' }}" alt="Foto de {{ rv.reviewer_name | escape }}" loading="lazy" width="640" height="640">
               {%- endif -%}
               <div class="quote__body">
-                {% render 'stars', rating: rating_n, count: 0, bare: true %}
+                {%- if rating_n > 0 -%}{% render 'stars', rating: rating_n, count: 0, bare: true %}{%- endif -%}
                 <blockquote>{{ rv.body_html | strip_html | strip }}</blockquote>
                 <figcaption>
                   <strong>{{ rv.reviewer_name }}</strong>
