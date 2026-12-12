@@ -230,7 +230,7 @@
           "type": "item",
           "settings": {
             "question": "¿Cuánto tarda el envío?",
-            "answer": "<p>El envío es gratis a todo el país. Cuando despachamos tu pedido te avisamos por mail.</p>"
+            "answer": "<p>El envío es gratis a todo el país y llega en 3 a 4 días hábiles. Cuando despachamos tu pedido te avisamos por mail.</p>"
           }
         },
         "q6": {

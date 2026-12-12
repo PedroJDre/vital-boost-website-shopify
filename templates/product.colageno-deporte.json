@@ -32,7 +32,7 @@
           "type": "accordion",
           "settings": {
             "title": "Envío y pago",
-            "content": "<p>Envío gratis a todo el país. Pagás en el checkout seguro y, cuando despachamos, te avisamos por mail.</p><p>Si llevás 2 o más potes de la misma fórmula, el descuento del pack se aplica solo en el carrito.</p>"
+            "content": "<p>Envío gratis a todo el país: llega en 3 a 4 días hábiles. Pagás en el checkout seguro y, cuando despachamos, te avisamos por mail.</p><p>Si llevás 2 o más potes de la misma fórmula, el descuento del pack se aplica solo en el carrito.</p>"
           }
         },
         "warn": {
@@ -143,7 +143,7 @@
           "type": "item",
           "settings": {
             "question": "¿Cuánto tarda el envío?",
-            "answer": "<p>El envío es gratis a todo el país. Cuando despachamos tu pedido te avisamos por mail.</p>"
+            "answer": "<p>El envío es gratis a todo el país y llega en 3 a 4 días hábiles. Cuando despachamos tu pedido te avisamos por mail.</p>"
           }
         },
         "q6": {

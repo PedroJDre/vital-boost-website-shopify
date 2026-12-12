@@ -17,6 +17,7 @@
     "formula_2_product": "colageno-belleza",
     "formula_3_product": "colageno-vitalidad",
     "payment_note": "Pagás con Mercado Pago",
+    "shipping_note": "Envío gratis · llega en 3 a 4 días hábiles",
     "blocks": {
       "15683396631634586217": {
         "type": "shopify://apps/inbox/blocks/chat/841fc607-4181-4ad1-842d-e24d7f8bad6b",
